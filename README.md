@@ -269,8 +269,6 @@ Each member contributes to a dedicated module, and Role 4 integrates the individ
 
 ## Repository
 
-## Repository
-
 GitHub: https://github.com/Aarti-panchal01/vehicle-damage-vision
 
 ClaimFrame is a collaborative project developed by a four-member team, with each member contributing to a dedicated module and the integration of the overall application.
