@@ -269,8 +269,29 @@ Each member contributes to a dedicated module, and Role 4 integrates the individ
 
 ## Repository
 
+## Repository
+
 GitHub: https://github.com/Aarti-panchal01/vehicle-damage-vision
-This was a team project led primarily by **Aarti Panchal**, who carried the bulk of the implementation and integration: the vision pipeline and evaluation, the end-to-end app, and its Vercel deployment. **Jyothika-aiml** contributed the deterministic cost engine and its tests. **Nakshathira B** contributed policy-document collection, retrieval, claim writing, and the related evaluation. These credits reflect code, commits, and project reports in the repository; they do not imply equal workload or hours.
+
+ClaimFrame is a collaborative project developed by a four-member team, with each member contributing to a dedicated module and the integration of the overall application.
+
+- **Aarti Panchal:** Led the major implementation and integration work, including the vision pipeline, vision evaluation, end-to-end application development, and Vercel deployment.
+
+- **Jyothika-aIml:** Developed the deterministic repair cost estimation engine, implemented cost calculation logic, and contributed to testing and validation.
+
+- **Nakshathira B:** Contributed to policy-document collection, policy retrieval, claim narrative generation, and related evaluation.
+
+- **Gaganashree R:** Contributed to Role 4 integration, including application workflow coordination, UI integration, communication between individual modules, error handling, and report generation.
+
+These contributions reflect the respective implementation responsibilities and project work of the team members. They do not imply equal workload or hours.
+
+## 📄 IEEE Research Paper
+
+Our project, **ClaimFrame: An Integrated, Evidence-Traceable Prototype for Vehicle Damage Assessment and Insurance Claim Preparation**, is documented in an IEEE-style research paper.
+
+The paper presents the system architecture, implementation methodology, experimental evaluation, results, limitations, and future enhancements.
+
+📥 [**View the IEEE Research Paper (PDF)**](docs/ClaimFrame_IEEE.pdf)
 
 ## Development
 
