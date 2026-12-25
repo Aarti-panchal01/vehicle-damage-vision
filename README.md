@@ -145,6 +145,8 @@ Run the following command from the project root:
 
 [Open the app](https://vehicle-damage-vision.vercel.app)
 
+![The claim form, with vehicle details on the left and what happens next on the right](docs/images/home.png)
+
 The app assesses visible damage, prepares an indicative repair estimate, and drafts a policy-evidence-linked explanation. It does not decide coverage, approve claims, or replace an insurer, repair professional, or human reviewer.
 
 ## Role completion
@@ -260,6 +262,22 @@ The integrated application produces:
 - Policy interpretations depend on the uploaded policy documents and retrieved evidence.
 - Depreciation assumptions must be checked against the applicable insurer policy before relying on the claimable estimate.
 - Final claim approval and settlement remain the responsibility of the insurance company.
+
+## Why we built it
+
+After a car accident, the owner has photos and a policy that is hard to read. We wanted to turn those into a first draft of a claim that a person can check.
+
+## What we learned
+
+- With 20 test images, one photo can move a score by several points. We show the range, not only the average.
+- Asking the model for a fixed format took valid first answers from 0% to 100% on Gemini.
+- The hardest errors are simple ones, like mixing up left and right.
+
+## With more time
+
+- A bigger test set with labels checked by a person who repairs cars.
+- Confirmed garage prices for the missing parts.
+- A human review of the policy statements still waiting for one.
 
 ## Team
 
