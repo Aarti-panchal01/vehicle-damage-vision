@@ -145,6 +145,8 @@ Run the following command from the project root:
 
 [Open the app](https://vehicle-damage-vision.vercel.app)
 
+![The claim form, with vehicle details on the left and what happens next on the right](docs/images/home.png)
+
 The app assesses visible damage, prepares an indicative repair estimate, and drafts a policy-evidence-linked explanation. It does not decide coverage, approve claims, or replace an insurer, repair professional, or human reviewer.
 
 ## Role completion
